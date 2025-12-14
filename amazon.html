@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="amazon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<body>
+    <nav>
+        <a href="/">
+        <img src="amazon-removebg-preview.png"  width="100"  alt="">
+        </a>
+
+        <div class="nav-country" >
+            <img src="location-removebg-preview.png"  height="30" alt="">
+        <div>
+            <p>Deliver to</p>
+            <h1>United Kingdom</h1>
+        </div>
+        </div>
+
+
+        <div class="nav-search">
+
+            <div class="nav-search-gategory">
+                <p>All</p>
+                <i class="fa-solid fa-caret-down"></i>
+
+            </div>
+
+            <input type="text" class="nav-search-input" placeholder="search amazon">
+
+            <div class="nav-search-icon">
+            <i class="fa-solid fa-magnifying-glass" ></i>
+</div>
+
+        </div>
+
+        <div class="nav-language">
+            <img src="flag.png" width="25px" alt="">
+            <p>EN</p>
+        <i class="fa-solid fa-caret-down" width="8px"></i>
+
+        </div>
+
+        <div class="nav-text">
+            <p>Hello,Sign in</p>
+            <h1>Account & List         <i class="fa-solid fa-caret-down" width="8px"></i> </h1>
+        </div>
+
+                <div class="nav-text">
+            <p>Return</p>
+            <h1>& Orders  </h1>
+        </div>
+
+        <a href="" class="nav-cart">
+            <i class="fa-solid fa-cart-shopping" width="35px "></i>
+            <h4>Cart</h4>
+        </a>
+    </nav>
+<!-- ********************************************************************************* -->
+<div class="nav-bottom">
+    <div>
+        <button class="menu-bar" id="menu-bar">
+        <i class="fa-solid fa-bars" width="25px"></i></button>
+        <p>All</p>
+    </div>
+
+    <p>Todays Deals</p>
+    <p>Customer Service</p>
+    <p>Registry</p>
+    <p>Gift Cards</p>
+    <p>Sell</p>
+</div>
+
+
+    <!-- ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ -->
+    
+
+
+        <button class="close-menu-bar" id="close-bar">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </nav>
+
+   <ul class="side-navBar" id="sideBar">
+            <li>Home</li>
+            <li>About</li>
+            <li>Services</li>
+            <li>Contact</li>  
+   </ul>
+<!-- ************************************************************************************ -->
+
+<div class="header-slider">
+    <a href="#" class="control-prev">&#x2190</a>
+    <a href="#" class="control-next">&#8594</a>
+    <ul>
+        <img src="book2.png" alt="" class="header-img" >
+        <img src="https://marketplace.canva.com/EAFUB5kf688/1/0/1600w/canva-skincare-product-presentation-JmwTvEHH0EQ.jpg" alt="" class="header-img" >
+        <img src="outfit.jpg" alt="" class="header-img"  >
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/002/058/986/small/online-shopping-store-on-website-and-mobile-phone-design-smart-business-marketing-concept-horizontal-view-illustration-free-vector.jpg" alt="" class="header-img" >
+        <img src="homeap.webp" alt="" class="header-img" >
+        <img src="data:image/jpeg;base64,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" alt="" class="header-img" >
+
+    </ul>
+</div>
+
+<div class="box-row header-box">
+    <div class="box-col">
+        <h3>Free international return</h3>
+        <img src="beauty1.png" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+     <div class="box-col">
+        <h3>Lunar new Year</h3>
+        <img src="book1.jpg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+     <div class="box-col">
+        <h3>Tot under $25</h3>
+        <img src="gadget.png" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+     <div class="box-col">
+        <h3>Deal in PCs</h3>
+        <img src="lunar1.png" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+
+  </div>
+    
+
+
+
+
+<div class="box-row ">
+    <div class="box-col">
+        <h3>fashion Mart</h3>
+        <img src="fahionmart.jpeg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+     <div class="box-col">
+        <h3>grooming Product</h3>
+        <img src="groomingp.jpeg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+     <div class="box-col">
+        <h3>Pets Food</h3>
+        <img src="petsfood.jpeg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+     <div class="box-col">
+        <h3>Latest Devices</h3>
+        <img src="latestdevice.jpg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+
+  </div>
+    
+<div class="product-slider">
+    <h2>Best Seller in Sports & outdoors</h2>
+    <div class="products">
+        <img src="biscuit.jpeg" alt="">
+        <img src="dumble.jpeg" alt="">
+        <img src="groomingp.jpeg" alt="">
+        <img src="bottle.jpeg" alt="">
+                <img src="helmet.jpeg" alt="">
+        <img src="tumbler.jpeg" alt="">
+        <img src="latestdevice.jpg" alt="">
+        <img src="rice.webp" alt="">
+        <img src="table.jpeg" alt="">
+        <img src="groomingp.jpeg" alt="">
+
+    </div>
+
+    
+</div>
+
+
+
+
+<div class="box-row ">
+    <div class="box-col">
+        <h3>fashion Mart</h3>
+        <img src="booklast.jpeg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+     <div class="box-col">
+        <h3>grooming Product</h3>
+        <img src="girls.jpeg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+     <div class="box-col">
+        <h3>Pets Food</h3>
+        <img src="chair.jpg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+     <div class="box-col">
+        <h3>Latest Devices</h3>
+        <img src="gaimg.jpeg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+  </div>
+
+<div class="product-slider-with-price">
+    <h2>Deal Under $25</h2>
+    <div class="products">
+        <div class="product-card">
+            <div class="product-img-con">
+                <img src="almary.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="stable.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="btshirt.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="almary1.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="gswet.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="gtshirt.jpg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="bswet.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="toy.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="gogles.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="table.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="nsuit.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="btshirt.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="clothes.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="chair.jpg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="gad2.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+         <div class="product-card">
+            <div class="product-img-con">
+                <img src="car.jpeg" alt="">
+            </div>
+
+            <div class="product-offer">
+                <p>27% Off </p><span>Deal</span>
+            </div>
+            <p class="Product-price">$ <span>14.49</span>List Price :$19.95</p>
+            <h4>This  is best for you</h4>
+        </div>
+
+
+    </div>
+</div>
+
+
+<div class="product-slider">
+    <h2>Best Seller in Sports & outdoors</h2>
+    <div class="products">
+        <img src="biscuit.jpeg" alt="">
+        <img src="p2.jpeg" alt="">
+        <img src="groomingp.jpeg" alt="">
+        <img src="p1.jpeg" alt="">
+                <img src="p4.jpeg" alt="">
+        <img src="tumbler.jpeg" alt="">
+        <img src="latestdevice.jpg" alt="">
+        <img src="rice.webp" alt="">
+        <img src="table.jpeg" alt="">
+        <img src="groomingp.jpeg" alt="">
+        <img src="p3.jpeg" alt="">
+
+    </div>
+
+    
+</div>
+
+
+<div class="box-row ">
+    <div class="box-col">
+        <h3>fashion Mart</h3>
+        <img src="sofa.jpeg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+     <div class="box-col">
+        <h3>grooming Product</h3>
+        <img src="sofa2.jpeg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+     <div class="box-col">
+        <h3>Pets Food</h3>
+        <img src="sofa3.jpeg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+
+     <div class="box-col">
+        <h3>Latest Devices</h3>
+        <img src="sofa4.jpeg" alt="">
+        <a href="/"> Shop More</a>
+    </div>
+  </div>
+
+  <footer>
+           <img src="amazon-removebg-preview.png"  width="100"  alt="">
+           <p>© 1996-2025, Amazon.com, Inc. or its affiliates</p>
+
+  </footer>
+<script src="amazon.js"></script>
+</body>
+</html>
